@@ -254,7 +254,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .case-erp-side .url{font-size:12.5px;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all}
 
 /* ---------- Services ---------- */
-.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
 .svc{
   background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;
   display:flex;flex-direction:column;box-shadow:var(--shadow);
@@ -367,7 +367,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .trust-item:nth-child(n+3){border-top:1px solid var(--line)}
   .start-grid{grid-template-columns:repeat(2,1fr)}
   .svc-grid{grid-template-columns:1fr;gap:16px}
-  .svc{display:grid;grid-template-columns:1fr 1fr;column-gap:0}
+  .svc{display:grid;grid-template-columns:1fr 1fr;column-gap:0;align-items:start}
   .svc-top{grid-column:1/-1}
   .svc-light,.svc-tiers,.svc-points,.svc-note,.svc-foot{grid-column:auto}
   .svc-tiers,.svc-points{align-self:start}
@@ -745,7 +745,7 @@ ul,ol{margin:0;padding:0;list-style:none}
           <div class="svc-top">
             <div class="svc-tags">
               <span class="tag tag-accent">레거시 유지보수</span>
-              <span class="tag">Java · Spring · JSP · Oracle</span>
+              <span class="tag">Java · Spring · Oracle</span>
             </div>
             <h3 id="svc3-title">Java/Spring 레거시 유지보수</h3>
             <p class="svc-desc">원래 담당자가 없어 고칠 사람을 찾고 있는 사내 웹 시스템. Java·Spring·JSP·Oracle 기반 시스템의 오류 원인을 찾고, 기존 코드 스타일을 지켜 고칩니다.</p>
